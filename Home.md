@@ -22,11 +22,17 @@ The data for the text analysis sums up to 3.24 MB of data.
 
 ## Network Analysis
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png)
+The network consisting of all characters in the books.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-2.png)
+The network consisting of the 'core' from previous picture. All the central characters.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-3.png)
+The same network as previous picture. This is showing all the different communities, with a different colour.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-31.png)
+The centrality table, showing closeness, navigation, eigenvector, googles pagerank, betweenes centrality and degree.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-32.png)
+The confusion matrix of the network from the second picture.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-33.png)
+The confusion matrix of a sub-network consisting only of nodes, which is related (family) to a Great House.
 
 The first network shows every character in the network. It is noted that most of the characters are connected in the middle of the graph. Since most of the outer persons are just a single node, or 2 with a single edge, they
 are removed for the community analysis. Otherwise they would each be a different community and it would pollute the analysis. The second graph shows all the nodes that were connected in the middle, and are also those, used for community analysis. The third network, shows all the different communities in the network, with each community having a different colour.
