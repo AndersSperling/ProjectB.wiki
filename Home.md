@@ -25,6 +25,9 @@ The data for the text analysis sums up to 3.24 MB of data.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-2.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-3.png)
+
+## Text Analysis
+We did this with the text.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-4.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-5.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-6.png)
@@ -39,9 +42,6 @@ The data for the text analysis sums up to 3.24 MB of data.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-15.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-16.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-17.png)
-## Text Analysis
-We did this with the text.
-
 ## Download DataSet
 The code and data is available for cloning [here](https://github.com/AndersSperling/ProjectB).
 
