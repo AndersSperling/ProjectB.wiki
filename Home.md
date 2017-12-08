@@ -25,6 +25,9 @@ The data for the text analysis sums up to 3.24 MB of data.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-2.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-3.png)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-31.png)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-32.png)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-33.png)
 
 ## Text Analysis
 We did this with the text.
