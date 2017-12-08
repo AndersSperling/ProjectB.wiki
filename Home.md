@@ -48,7 +48,7 @@ We did this with the text.
 ## Download DataSet
 The code and data is available for cloning [here](https://github.com/AndersSperling/ProjectB).
 
-The github data files contains GIT LFS references, to get the actual resources, run a 'git lfs pull' on the cloned repository to convert the the original files.
+The github data files contains GIT LFS references, to get the actual resources, run a 'git lfs pull' on the cloned repository to convert the the original files. More info about GIT-LFS [https://git-lfs.github.com/](https://git-lfs.github.com/)
 
 ## Explainer Notebook
 The explainer notebook is available [here](https://github.com/AndersSperling/ProjectB/blob/master/asoiaf.ipynb).
