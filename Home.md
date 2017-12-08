@@ -21,17 +21,34 @@ URL: [https://www.opensubtitles.org/](https://www.opensubtitles.org/)
 The data for the text analysis sums up to 3.24 MB of data. 
 
 ## Network Analysis
+
+For this analysis, we want to do the following
+1. Construct a graph over the character relations using networkX and webdata (construct the plot)
+2. Perform centrality analysis using multiple methods and finding the character(s) with the highest centrality.
+3. Evaluate the Great Houses of Westeros as communities in the full graph and on a subgraph containing the only the characters found in the great houses.
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png)
+
 The network consisting of all characters in the books.
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-2.png)
+
 The network consisting of the 'core' from previous picture. All the central characters.
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-3.png)
+
 The same network as previous picture. This is showing all the different communities, with a different colour.
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-31.png)
+
 The centrality table, showing closeness, navigation, eigenvector, googles pagerank, betweenes centrality and degree.
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-32.png)
+
 The confusion matrix of the network from the second picture.
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-33.png)
+
 The confusion matrix of a sub-network consisting only of nodes, which is related (family) to a Great House.
 
 The first network shows every character in the network. It is noted that most of the characters are connected in the middle of the graph. Since most of the outer persons are just a single node, or 2 with a single edge, they
