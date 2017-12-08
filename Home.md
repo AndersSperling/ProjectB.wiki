@@ -23,7 +23,22 @@ The data for the text analysis sums up to 3.24 MB of data.
 
 ## Network Analysis
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png)
-
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-2)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-3)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-4)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-5)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-6)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-7)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-8)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-9)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-10)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-11)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-12)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-13)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-14)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-15)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-16)
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png-17)
 ## Text Analysis
 We did this with the text.
 
