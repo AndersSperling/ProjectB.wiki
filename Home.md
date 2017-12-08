@@ -35,19 +35,25 @@ For the data we’ve set ourselves a few goals:
 2. For each of the 9 great houses, analyze the sentiment by using the nltk library to find similar words, and determine which of the houses is held in the highest regard
 3. Use the top ten characters from the prior network analysis, analyze these using the nltk library to find similar words, and run the sentiment analysis on these words, to determine which of the characters is the most liked.
 
-
+Season 1:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-4.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-5.png)
+Season 2:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-6.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-7.png)
+Season 3:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-8.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-9.png)
+Season 4:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-10.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-11.png)
+Season 5:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-12.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-13.png)
+Season 6:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-14.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-15.png)
+Season 7:
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-16.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-17.png)
 ## Download DataSet
@@ -57,4 +63,3 @@ The github data files contains GIT LFS references, to get the actual resources, 
 
 ## Explainer Notebook
 The explainer notebook is available [here](https://github.com/AndersSperling/ProjectB/blob/master/asoiaf.ipynb).
-
