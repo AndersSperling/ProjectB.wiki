@@ -1,6 +1,5 @@
-# Projekt B
-## Explaining Video
-
+## Project A - Explaining Video
+[YOUTUBE](https://www.youtube.com/watch?v=ypzEA1nOmO4&feature=youtu.be)
 
 ## Dataset
 ### Network
@@ -28,6 +27,7 @@ The data for the text analysis sums up to 3.24 MB of data.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-31.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-32.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-33.png)
+
 The first network shows every character in the network. It is noted that most of the characters are connected in the middle of the graph. Since most of the outer persons are just a single node, or 2 with a single edge, they
 are removed for the community analysis. Otherwise they would each be a different community and it would pollute the analysis. The second graph shows all the nodes that were connected in the middle, and are also those, used for community analysis. The third network, shows all the different communities in the network, with each community having a different colour.
 The tables shows the centrality and the different communities. Important to note here is that Jon Snow is only the 9th most important person according to centrality. And Jaime is the main character of the book.
