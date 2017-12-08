@@ -19,7 +19,7 @@ We have visited a total of 2046 character-pages multiple times, extracting the d
 The data for the text analysis sums up to 3.24 MB of data.
 
 ## Network Analysis
-
+![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown.png)
 
 ## Text Analysis
 We did this with the text.
