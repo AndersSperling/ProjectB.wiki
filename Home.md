@@ -31,9 +31,10 @@ The data for the text analysis sums up to 3.24 MB of data.
 
 ## Text Analysis
 For the data we’ve set ourselves a few goals: 
-1. Analyze transcripts from each of the seasons of the shows, in order to determine the sentiment in each of these
-2. For each of the 9 great houses, analyze the sentiment by using the nltk library to find similar words, and determine which of the houses is held in the highest regard
-3. Use the top ten characters from the prior network analysis, analyze these using the nltk library to find similar words, and run the sentiment analysis on these words, to determine which of the characters is the most liked.
+1. Use the nltk library to create a lexical dispersion plot over the great house names, in order to determine which of the houses is mentioned the most throughout each season.
+2. Analyze transcripts from each of the seasons of the shows, in order to determine the sentiment in each of these
+3. For each of the 9 great houses, analyze the sentiment by using the nltk library to find similar words, and determine which of the houses is held in the highest regard
+4. Use the top ten characters from the prior network analysis, analyze these using the nltk library to find similar words, and run the sentiment analysis on these words, to determine which of the characters is the most liked.
 
 Season 1:
 
@@ -69,6 +70,9 @@ Season 7:
 
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-16.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-17.png)
+
+Further analysis and explanation of the dispersion plots and their complementing sentiment graphs can be found in the natural language analysis part of the notebook.
+
 ## Download DataSet
 The code and data is available for cloning [here](https://github.com/AndersSperling/ProjectB).
 
