@@ -30,7 +30,12 @@ The data for the text analysis sums up to 3.24 MB of data.
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-33.png)
 
 ## Text Analysis
-We did this with the text.
+For the data we’ve set ourselves a few goals: 
+1. Analyze transcripts from each of the seasons of the shows, in order to determine the sentiment in each of these
+2. For each of the 9 great houses, analyze the sentiment by using the nltk library to find similar words, and determine which of the houses is held in the highest regard
+3. Use the top ten characters from the prior network analysis, analyze these using the nltk library to find similar words, and run the sentiment analysis on these words, to determine which of the characters is the most liked.
+
+
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-4.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-5.png)
 ![](https://github.com/AndersSperling/ProjectB/blob/master/graphs/Unknown-6.png)
