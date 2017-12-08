@@ -7,7 +7,7 @@ URL: http://awoiaf.westeros.org/
 This wiki reflects the book series of the TV-series 'Game of Thrones'.
 In particular, we've collected a set of characters, and for each character, we collected a set of neighbours. Also, we collected sets of characters for the great houses of Westeros - 'Martell', 'Stark', 'Frey', 'Lannister', 'Tyrell', 'Targaryen', 'Baratheon', 'Greyjoy' and 'Bolton'.
 
-We have visited a total 
+We have visited a total of 2046 pages multiple times, 
 ### Text
 
 (-- remove --)
